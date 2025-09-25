@@ -1,0 +1,23 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100dvh;
+    background-attachment: rgb(175, 175, 156);
+}
+table {
+    background-color: #817a7a;
+}
+
+table, thead th, td{
+    border: solid 1px;
+    padding: 6px;
+    text-align: center;
+    border-collapse: collapse;
+}
+
+td {
+    max-width: 400px;
+    overflow-y: auto;
+    overflow-x: auto;
+}
